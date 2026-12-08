@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "at00emu",
+  "system": "atari",
+  "system_name": "Atari 2600 / 7800 / 5200",
+  "about": "An Atari 2600, 7800 and 5200 emulator in Rust, written from scratch.",
+  "source": "emuforge/at00emu",
+  "docs": "/at00emu/",
+  "media": "/at00emu-compatibility/"
+}
